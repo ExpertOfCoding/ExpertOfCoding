@@ -1,98 +1,231 @@
-# Tarik
+# ExpertOfCoding
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Tarik&fontAlign=50&fontAlignY=40&color=0:0f2027,50:203a43,100:2c5364&fontColor=ffffff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ExpertOfCoding&fontAlign=50&fontAlignY=40&color=0:0f2027,50:203a43,100:2c5364&fontColor=ffffff" />
 
 </div>
 
 ---
 
-## About Me
+# Tarık Can
 
-* Fullstack developer
-* Interested in **game development** and **system programming**
-* Learning and building with modern technologies
-* Future goal: **Live in Japan and build global products**
+**17 y/o Software Developer – 11th Grade Student**
+
+I love building things, learning new technologies and pushing ideas into real projects.
 
 ---
 
-## Tech Stack
+# About Me
+
+* Name: **Tarık Can**
+* Age: **17**
+* Grade: **11th Grade**
+* Developer focused on **backend systems, mobile apps and experimental projects**
+* Curious about **low level programming, game development and machine learning**
+
+I usually try to build whatever idea comes to my mind and push it as far as possible using the tools I have.
+
+---
+
+# Software Development
+
+### Backend
+
+* **Go**
+
+  * Mostly used with **Fiber v3**
+  * Built backend services and APIs
+
+* **JavaScript**
+
+  * Node.js
+  * Express.js
+  * Middleware architecture
+
+* **Rust**
+
+  * Actix
+  * Axum
+
+---
+
+### Mobile & Frontend
+
+* **React**
+
+  * Built a **production-ready news platform** for an agency
+  * Project later became inactive after the agency closed
+
+* **React Native**
+
+  * Published **1 mobile application on Google Play Store**
+  * Later switched to **Kotlin**
+
+* **Kotlin**
+
+  * App currently published on **Google Play Store**
+  * Project name: **LynqoFin**
+  * Tech stack:
+
+    * Jetpack Compose
+    * MVVM
+
+---
+
+### Python
+
+Used for:
+
+* Automation
+* Mediapipe experiments
+* UDP servers
+* Rapid prototyping
+* Utility scripts
+
+Future interest:
+
+* **Machine Learning**
+
+---
+
+### Web Technologies
+
+* HTML
+* CSS
+* TailwindCSS
+* shadcn/ui
+
+---
+
+# Game Development
+
+* Built **small experiments with Unity**
+* Planning to focus more on **game development in the future**
+
+Current direction:
+
+* Learn **Blender**
+* Move to **Unreal Engine**
+* Focus on **VFX and asset creation**
+
+---
+
+# Cloud Experience
+
+**Google Cloud**
+
+* Created **2 servers**
+* Used **Virtual Machines**
+* Basic deployment and server management experience
+
+---
+
+# Electronics & Robotics
+
+* ESP32
+* Raspberry Pi
+* Arduino
+
+Hardware experience:
+
+* TFT Screens
+* ILI9341 displays
+* PCB design
+
+Competitions:
+
+* SUMO robots
+* Maze solving robots
+* Line follower robots
+
+Achievements:
+
+* **ITURO competition**
+* Reached **Top 5 twice**
+
+---
+
+# Interests
+
+Things I enjoy outside coding:
+
+* Watching **anime movies every weekend**
+* Reading **manga**
+* Reading **light novels**
+* **Vocaloid music**
+* Playing **Minecraft**
+* Learning new technologies
+
+---
+
+# Current Project
+
+### LynqoFin
+
+Language learning mobile application.
+
+Technologies:
+
+* Kotlin
+* Jetpack Compose
+* MVVM
+
+Published on **Google Play Store**
+
+---
+
+# Currently Learning
+
+* Blender
+
+  * Character design
+  * VFX
+
+* Unreal Engine
+
+---
+
+# Tech Stack
 
 <div align="center">
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge\&logo=rust)
+![NodeJS](https://img.shields.io/badge/NodeJS-339933?style=for-the-badge\&logo=node.js)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python)
 ![Tailwind](https://img.shields.io/badge/TailwindCSS-0ea5e9?style=for-the-badge\&logo=tailwindcss)
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge\&logo=rust)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python)
-
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge\&logo=unity)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge\&logo=blender)
-
 </div>
 
 ---
 
-## GitHub Stats
+# GitHub Stats
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)
+![stats](https://github-readme-stats.vercel.app/api?username=ExpertOfCoding\&show_icons=true\&theme=tokyonight\&hide_border=true)
 
-![streak](https://streak-stats.demolab.com?user=USERNAME\&theme=tokyonight\&hide_border=true)
+![streak](https://streak-stats.demolab.com?user=ExpertOfCoding\&theme=tokyonight\&hide_border=true)
 
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ExpertOfCoding\&layout=compact\&theme=tokyonight\&hide_border=true)
 
 </div>
 
 ---
 
-## Activity Graph
+# Activity Graph
 
 <div align="center">
 
-![graph](https://github-readme-activity-graph.vercel.app/graph?username=USERNAME\&theme=tokyo-night\&hide_border=true)
+![graph](https://github-readme-activity-graph.vercel.app/graph?username=ExpertOfCoding\&theme=tokyo-night\&hide_border=true)
 
 </div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-![snake](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-## Current Focus
-
-* Building **fullstack web apps**
-* Learning **low level programming**
-* Developing **games with Unity**
-* Exploring **3D pipelines with Blender**
-
----
-
-## Projects
-
-| Project       | Description           |
-| ------------- | --------------------- |
-| Kader Comics  | Online comic platform |
-| Game Projects | Unity experiments     |
-| Backend APIs  | Rust / Go services    |
-
----
-
-## Contact
-
-* GitHub: https://github.com/USERNAME
 
 ---
 
